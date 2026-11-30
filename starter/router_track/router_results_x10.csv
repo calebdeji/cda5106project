@@ -1,0 +1,10 @@
+trace,policy,threshold_ms,completed,throughput_req_s,p95_ttft_ms,p95_latency_ms,prefix_hit_rate,max_replica_jobs,makespan_ms
+balanced,round_robin,,72,23.2708,114,178,0.0,24,3094
+balanced,least_backlog,,72,23.3463,72,158,0.375,26,3084
+balanced,student,10.0,72,23.3463,72,158,0.4306,25,3084
+hot_prefix,round_robin,,72,23.166,90,170,0.9167,24,3108
+hot_prefix,least_backlog,,72,23.2708,62,154,0.9167,25,3094
+hot_prefix,student,10.0,72,23.2708,62,154,0.9167,25,3094
+bursty,round_robin,,72,24.5399,1438,1534,0.0,24,2934
+bursty,least_backlog,,72,25.9553,1382,1434,0.2917,25,2774
+bursty,student,10.0,72,25.9553,1386,1430,0.2917,25,2774
